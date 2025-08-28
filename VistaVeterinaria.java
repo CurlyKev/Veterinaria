@@ -2,10 +2,10 @@ import javax.swing.*;
 import java.awt.*;
 import java.time.LocalDate;
 
-public class VistaVeterinariaGUI extends JFrame {
+public class VistaVeterinaria extends JFrame {
     private ControladorVeterinaria controlador;
 
-    public VistaVeterinariaGUI(ControladorVeterinaria controlador) {
+    public VistaVeterinaria(ControladorVeterinaria controlador) {
         this.controlador = controlador;
         setTitle("Clínica Veterinaria");
         setSize(400, 300);
